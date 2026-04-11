@@ -40,7 +40,10 @@
         let score = {
             win: 0,
             lost: 0,
-            tie: 0
+            tie: 0,
+            displayScore: function(){
+                return `No of mathces won: ${score.win} | lost: ${score.lost} | tie: ${score.tie}`
+            }
         };
 
         // Function to get computer's choice
@@ -101,8 +104,9 @@
             return alert(`You have Chosen ${userMove}. Computer Choice is ${computerMove}.
             
             \n${result}
+        ${score.displayScore()}`);
             
-            won: ${score.win} | lost: ${score.lost} | tie: ${score.tie}`);
+            
         }
          //Improvement - 5:36:26
 

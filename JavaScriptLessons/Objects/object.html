@@ -7,46 +7,91 @@
 </head>
 <body>
     <script>
+        // let products = {
+        //     company: 'Apple',
+        //     price: 861,
+        //    'item-name': 'T-shirt',
+        // };
+
+        // console.log(products);
+        // console.log(products.company);// accessing the value of company key using dot notation
+        // console.log(products.price);
+        // console.log(products['item-name']);// accessing the value of item-name key using bracket notation
+        // products.company = 'Samsung';
+        // console.log(products);
+
+        // console.log(products['company']);// accessing the value of company key using bracket notation
+        // console.log(products['price']);
+        // console.log(products['item-name']);//keys are passed using string in bracket notation
+        // products['company'] = 'OnePlus';
+        // console.log(products);
+
+        // // dot notation cannot be used when the key has space or hyphen in it. In such cases we have to use bracket notation and pass the key as a string.
+        // let propertyName = 'item-name';
+        // console.log(products[propertyName]);// accessing the value of item-name key using bracket notation and variable as key name
+        // products[propertyName] = 'Jeans';
+        // console.log(products);
+        // console.log(products.propertyName);// this will not work because propertyName is a variable and not a key in the products object. It will return undefined.
+
+        // delete products.company;// deleting the company key from the products object
+        // console.log(products);
+
+        // products = {
+        //     company: 'Apple',
+        //     price: 861,
+        //    'item-name': 'T-shirt',
+        //    displayPrice: function(){
+        //     console.log(`The price of the product is ${this.price}`);// this keyword refers to the current object, which is products in this case. It is used to access the properties of the current object.
+        //      return `The price of the product is ${products.price}`;
+        //    }
+        // };
+        // console.log(products.displayPrice());
+
+        //Autoboxing in JavaScript is the automatic conversion of primitive values (like strings, numbers, and booleans) into their corresponding object wrappers when we try to access properties or methods on them. For example, when we try to access a property or method on a string primitive, JavaScript automatically converts it into a String object so that we can use the properties and methods of the String object.
+        // console.log('Hello'.length); // 5
+
+
+        //Objects are reference data types in JavaScript, which means that when we assign an object to a variable, we are actually assigning a reference to that object in memory. When we copy that variable to another variable, we are copying the reference, not the actual object. This means that both variables will point to the same object in memory, and any changes made to the object through one variable will be reflected when accessed through the other variable.
+        // For example:Normal 
+        let a= 5;
+        let b = a;
+        console.log(`${a}, ${b}`); // 5, 5
+        a=8;
+        console.log(`${a}, ${b}`); // 8, 5
+
+        // For example: Objects
+        let x = {num: 5};
+        let y = x;
+        console.log(`x: ${x.num}, y: ${y.num}`); // x: 5, y: 5
+        x.num = 8;
+        console.log(`x: ${x.num}, y: ${y.num}`); // x: 8, y: 8
+
+        let p = {pop: 'India'};
+        let q = {pop: 'India'};
+        console.log(p==q); // false because p and q are two different objects in memory, even though they have the same properties and values. They are not the same reference, so they are not equal when compared using the == operator.
+        console.log(p===q); // false for the same reason as above. The === operator also checks for reference equality when comparing objects, so it will return false for p and q.
+
+        //Deep copy of an object can be created using JSON.parse() and JSON.stringify() methods. This method converts the object into a JSON string and then parses it back into a new object, creating a deep copy of the original object. However, this method has some limitations, such as it cannot copy functions, undefined values, and circular references.
+
+        //Objct Shortcuts
+
+        //1- De-Structuring
+        
         let products = {
             company: 'Apple',
             price: 861,
            'item-name': 'T-shirt',
         };
+        //destructuring 
+        // let company = products.company
 
-        console.log(products);
-        console.log(products.company);// accessing the value of company key using dot notation
-        console.log(products.price);
-        console.log(products['item-name']);// accessing the value of item-name key using bracket notation
-        products.company = 'Samsung';
-        console.log(products);
+        //is same as 
+        let {company, price} = products;
+        console.log(company);
+        console.log(price);
 
-        console.log(products['company']);// accessing the value of company key using bracket notation
-        console.log(products['price']);
-        console.log(products['item-name']);//keys are passed using string in bracket notation
-        products['company'] = 'OnePlus';
-        console.log(products);
 
-        // dot notation cannot be used when the key has space or hyphen in it. In such cases we have to use bracket notation and pass the key as a string.
-        let propertyName = 'item-name';
-        console.log(products[propertyName]);// accessing the value of item-name key using bracket notation and variable as key name
-        products[propertyName] = 'Jeans';
-        console.log(products);
-        console.log(products.propertyName);// this will not work because propertyName is a variable and not a key in the products object. It will return undefined.
-
-        delete products.company;// deleting the company key from the products object
-        console.log(products);
-
-        products = {
-            company: 'Apple',
-            price: 861,
-           'item-name': 'T-shirt',
-           displayPrice: function(){
-            console.log(`The price of the product is ${this.price}`);// this keyword refers to the current object, which is products in this case. It is used to access the properties of the current object.
-             return `The price of the product is ${products.price}`;
-           }
-        };
-        console.log(products.displayPrice());
-
+        
     </script>
 </body>
 </html>
