@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truthy and Falsy</title>
+</head>
+<body>
+    
+    <script>
+        //falsy values in JavaScript are values that are considered false when evaluated in a boolean context. There are six falsy values in JavaScript: false, 0, '', null, undefined, and NaN. All other values are considered truthy.
+        // Console.log(Boolean(0)); // false
+        // Console.log(Boolean('')); // false
+        // Console.log(Boolean(null)); // false
+        // Console.log(Boolean(undefined)); // false
+        // confirm.log(Boolean(NaN)); // false
+
+        // Truthy values are values that are considered true when evaluated in a boolean context. All values that are not falsy are considered truthy. This includes non-empty strings, non-zero numbers, objects, arrays, and functions.
+        // Console.log(Boolean('Hello')); // true
+        // Console.log(Boolean(42)); // true
+        // Console.log(Boolean([])); // true
+        // Console.log(Boolean({})); // true
+
+
+        let age = null;
+        console.log(age); // undefined
+
+        if (age){
+            console.log('You have a valid age');
+        }else{
+            console.log('Aap avtar hain');
+        }
+
+        //define NaN
+        let x = 0 / 0;
+        console.log(x); // NaN
+        console.log(Boolean(x)); // false
+
+
+        let y = 10 / 0;
+        console.log(y); // Infinity
+
+        let z = "";
+        console.log(z); // ""
+        console.log(Boolean(z)); // false
+    </script>
+</body>
+</html>

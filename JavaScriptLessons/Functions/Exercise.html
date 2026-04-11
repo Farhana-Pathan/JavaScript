@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Exercise</title>
+</head>
+<body>
+    <script>
+        // Fuction To Check if a number is Even or Odd
+        function checkEvenOdd(num){
+            if(num % 2 === 0){
+                return 'Even';
+            }else{
+                return 'Odd';
+            }
+        }
+        console.log(checkEvenOdd(4));
+        console.log(checkEvenOdd(7));
+
+        // Function to Check the large number among two numbers
+        function findLargest(num1, num2){
+            if(num1 > num2){
+                return `${num1} is larger than ${num2}`;
+            }else{
+                return `${num2} is larger than ${num1}`;
+            }
+        }
+        console.log(findLargest(10, 5));
+        console.log(findLargest(3, 8));
+
+// Function to convet Celsius to Fahrenheit
+        function celsiusToFahrenhit(celsius){
+            let fahrenheit = (celsius * 9/5) + 32;
+            return `${celsius}C is equal to ${fahrenheit}F`;
+        }
+
+        console.log(celsiusToFahrenhit(0));
+        console.log(celsiusToFahrenhit(100));
+        console.log(celsiusToFahrenhit(37));
+    </script>
+</body>
+</html>

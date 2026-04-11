@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricaket Game</title>
+
+</head>
+<body style="display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh;">
+    
+    <h1 style="padding: 20px; margin: 20px;">Bat Ball Stump Game</h1>
+
+    <div style="display: flex; gap: 20px;">
+
+    <button class="btn" onclick="
+    let computerChoice = ComputerChoice();
+    let resultMsg = getResult('Bat', computerChoice);
+    showResult('Bat', computerChoice, resultMsg);
+    ">Bat</button>
+
+    <!-- // Ball button -->
+    <button class="btn" onclick="; 
+    computerChoice = ComputerChoice();
+    resultMsg = getResult('Ball', computerChoice);
+    showResult('Ball', computerChoice, resultMsg);">Ball</button>
+
+    <!-- // Stump button -->
+    <button class="btn" onclick="
+    computerChoice = ComputerChoice();
+    resultMsg = getResult('Stump', computerChoice);
+    showResult('Stump', computerChoice, resultMsg);">Stump</button>
+    </div>
+
+    
+
+
+   
+    <script>
+
+        // Function to get computer's choice
+        function ComputerChoice(){
+            let randomNumber = Math.random() * 3;
+            if(randomNumber > 0 && randomNumber <= 1) {
+                return 'Bat';
+            }else if (randomNumber > 1 && randomNumber <= 2){
+                return 'Ball';
+            }else{
+                return 'Stump';
+            }
+        }
+        
+        // Function to determine the result of the game
+        function getResult(userMove , computerMove){
+            if (userMove === 'Bat') {
+                if (computerMove === 'Ball') {
+                    return 'You win!';// Bat beats Ball
+                }
+                else if (computerMove === 'Bat') {
+                    return 'Tie!';// Bat vs Bat is a tie
+                }
+                else {
+                    return 'You lose!';// Bat loses to Stump
+                }
+            } else if (userMove === 'Ball') {
+                if(computerMove === 'Ball'){
+                    return 'Tie!';
+                }else if(computerMove === 'Stump'){
+                    return 'You win!';
+                }else{
+                    return 'You lose!';
+                }
+            } else if (userMove === 'Stump') {
+                if(computerMove === 'Stump'){
+                    return 'Tie!'; 
+                }else if(computerMove === 'Ball'){
+                    return 'You win!';
+                }else{
+                    return 'You lose!';
+                }
+            }
+
+        }
+
+        function showResult(userMove, computerMove, result){
+            return alert(`You have Chosen ${userMove}. Computer Choice is ${computerMove}.\n${result}`);
+        }
+         //Improvement - 5:36:26
+    </script>
+</body>
+</html>

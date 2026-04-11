@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise2 Variables</title>
+</head>
+<body>
+    <p id="name-on-page"></p>
+    <script>
+        // Exercise 2: Variables
+        let name = "Farhana";
+        let age = 20;
+        let isStudent = true;
+
+        console.log(name);
+        console.log(age);
+        console.log(isStudent);
+
+        document.querySelector("#name-on-page").innerText = `My name is ${name}.`;
+        
+        const GSTPercentage = 18;
+        let totalValue = ((15599-(10/100)*155990)- 272) + (2499-(41/100*2499)-29 +20 + 25)*GSTPercentage/100;
+        console.log(`The total value is ${totalValue}.`);
+
+        //Eval mathod to calculate the total value of the bag with GST included.
+
+        console.log(eval('23+45-78+10*2/5'));
+    </script>
+</body>
+</html>

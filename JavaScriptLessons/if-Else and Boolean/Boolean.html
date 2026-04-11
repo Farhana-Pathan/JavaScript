@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boolean</title>
+</head>
+<body>
+    
+    
+    <script>
+        // console.log(typeof(5>8));
+
+
+        console.log(5 == 5.0);//loose equality operator due to type coercion it converts the number 5.0 to number 5 and then compares it with 5 and returns true.
+        console.log(5 == 5);
+        console.log(5 === 5.0);//strict equality operator does not perform type coercion and compares both value and type and returns true because both value and type are same.
+        console.log(5 === 5);
+
+        console.log(5 == '5.0');//loose equality operator due to type coercion it converts the string '5.0' to number 5 and then compares it with 5 and returns true.
+        console.log(5 == '5');
+        console.log(5 === '5.0');//strict equality operator does not perform type coercion and compares both value and type and returns false because 5 is a number and '5.0' is a string.
+        console.log(5 === '5');
+
+    </script>
+</body>
+</html>

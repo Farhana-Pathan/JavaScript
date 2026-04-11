@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+<body>
+    
+    <script>
+
+    // let age = 21;
+    // console.log(age);
+    // age = 22;
+    // console.log(age);
+    // age = 23;
+    // console.log(age);
+
+    // function PrintAge(){
+    //     console.log(age);
+    // }
+    // PrintAge();
+    // age = 24;
+    // PrintAge();
+
+
+    //Return Function
+    function generateRandomeMove(){
+        let random = Math.random();
+        let randomMove = (random * 3); 
+        return randomMove;
+    }
+    console.log(generateRandomeMove());
+    console.log(generateRandomeMove());
+    console.log(generateRandomeMove());
+    console.log(generateRandomeMove());
+
+    // Function to Determine You can Drive or not
+    function DetermineDirivingEligibility(age){
+        if(age === undefined){
+            return 'Please provide your age';
+        }   
+        if(age >= 18){
+            return 'You can drive';
+        }else{
+            return 'You cannot drive';
+        }
+    }
+    console.log(DetermineDirivingEligibility(17));
+    console.log(DetermineDirivingEligibility(0));  
+    console.log(DetermineDirivingEligibility());
+    
+    
+    // Parameterized Function
+    function sum(a, b){ //while defining its a parameter
+        return a + b;
+    }
+    console.log(sum(5, 10)); // while calling its an argument
+    console.log(sum(15, 20));
+    console.log(sum(25, 30));
+
+    // Function with Default Parameter
+    function greet(name = 'Pyare'){ // name is a parameter with default value 'Guest'
+        console.log(`Hello! ${name}`); // name is not defined here, it will be taken from the parameter if provided, otherwise it will be undefined
+    }
+
+    greet('Farhana');
+    greet(); // Uses the default value 'Guest'
+
+
+    </script>
+
+</body>
+</html>

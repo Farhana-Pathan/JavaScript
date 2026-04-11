@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IF Alternatives</title>
+</head>
+<body>
+    <script>
+
+        //If-Else 
+        let age;
+        let resultMsg;
+        if (age >= 18) {
+            resultMsg = 'You are an adult';
+        } else {
+            resultMsg = 'You are a minor';
+        }
+        console.log(resultMsg);
+
+        // Ternary operator is a shorthand way of writing an if-else statement. It takes three operands: a condition, a value to return if the condition is true, and a value to return if the condition is false. The syntax for the ternary operator is: condition ? valueIfTrue : valueIfFalse.
+        let result = age >= 18 ? 'You are an adult' : 'You are a minor';
+        console.log(result);
+
+        // Guard Operators are a way to handle cases where a value may be null or undefined. They allow you to provide a default value in case the original value is null or undefined. The syntax for the guard operator is: value ?? defaultValue.
+
+        let FinalAge = age || 18; // If age is falsy (like 0, null, undefined), it will default to 18
+        console.log(age);
+        console.log(FinalAge);
+
+        // Default Operators are used to provide default values for function parameters. They allow you to specify a default value for a parameter in case the caller does not provide one. The syntax for default parameters is: function functionName(parameter = defaultValue) { ... }.
+
+        FinalAge = age ?? 18; // If age is null or undefined, it will default to 18
+        console.log(age);
+        console.log(FinalAge); 
+
+    </script>
+    
+</body>
+</html>

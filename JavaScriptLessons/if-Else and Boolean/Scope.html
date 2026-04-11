@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scope</title>
+</head>
+<body>
+    <script>
+        let age = 34;
+        let message;
+        // if (age > 18){
+        //     let message = 'You Can Drive';
+        // }else{
+        //     message = 'You cannot Drive';
+        // }
+        // console.log(message); // ReferenceError: message is not defined because message is defined inside the if block and it is not accessible outside the block.
+        
+        if (age > 18){
+            message = 'You Can Drive';
+             // You Can Drive
+        }else{
+            message = 'You cannot Drive';
+             // You cannot Drive
+        }
+        console.log(message); // ReferenceError: message is not defined because message is defined inside the if block and it is not accessible outside the block.
+
+
+
+    </script>
+</body>
+</html>
