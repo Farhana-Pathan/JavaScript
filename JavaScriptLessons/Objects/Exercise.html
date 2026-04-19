@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Practice Set</title>
+</head>
+<body>
+    <script>
+
+        //Q1 Create Object
+        let Product = {
+            Company: 'Mango',
+            itemName: 'Cottan striped T-Shirt',
+            itemName1: 'Gulgeri',
+            price: 861,
+            deliveryTime: '2-Days',
+            
+        };
+        console.log(Product.Company);
+        console.log(Product.price)
+        //Q2 Create Two Refrences of this Object Change in One and Observe Changes in Other
+        CopyProduct = Product
+        console.log(CopyProduct.itemName);
+        
+        console.log(CopyProduct)
+
+        //Q3 Use Bracket Notation to dias play delivery-time
+        console.log(Product['deliveryTime']);
+
+        //Give an Object {message: 'good job', status: 'complete'}, use de-structuring to create two variables message and status.
+
+        let success = {
+            message: "Good Job",
+            status: "complete",
+        };
+        let {message, status} = success;
+        console.log(message);
+        console.log(status);
+
+
+        // isidenticalProduct Function in Products Obj
+        
+        function isidenticalProduct(product1, product2){
+            if (typeof product1 !== 'object' || typeof product2 !== 'object'){
+                    return false;
+                }
+
+            if (product1 == Product2){
+                return true;
+            }
+            if (product1.itemName === product2.itemName && product1.Company === product2.Company && product1.price === product2.price){
+                return true;
+            }
+            else{
+                return false;
+            }
+        }
+        let Product2 = {
+            Company: 'Mango',
+            // itemName: 'Cottan striped T-Shirt',
+            itemName: 'Gulgeri',
+            price: 861,
+            deliveryTime: '2-Days',
+            
+        };
+        console.log(isidenticalProduct(Product, ''));
+        console.log(isidenticalProduct(Product, Product));
+        console.log(isidenticalProduct(Product, Product2));
+
+        let Product3 = {
+            Company: 'Mango',
+            // itemName: 'Cottan striped T-Shirt',
+            itemName: 'Gulgeri',
+            price: 861,
+            deliveryTime: '2-Days',
+            
+        };
+        
+        console.log(isidenticalProduct(Product2, Product3));
+
+    </script>
+</body>
+</html>

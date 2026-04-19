@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+</head>
+<body>
+    <script>
+        // let Product = {
+        //     name: 'TShirt',
+        //     price: 789,
+        //     rating: {
+        //         stars: 4.5,
+        //         noOfReviews: 453,
+        //     },
+        // };
+        // console.log(typeof Product);
+        // console.log(Product);
+        // let str = JSON.stringify(Product);//converts JS Object into JSON Object
+        // console.log(typeof str);
+        // console.log(str);
+
+
+        // let newProduct = JSON.parse(str);
+        // console.log(typeof newProduct);
+        // console.log(newProduct);
+
+        let Product = {
+            name: 'TShirt',
+            price: 789,
+            rating: {
+                stars: 4.5,
+                noOfReviews: 453,
+            },
+        };
+
+        // localStorage.setItem('Name', 'Farhana');
+
+        // localStorage.setItem('product', Product)//[object Object] its called a grabage value 
+
+        // localStorage.setItem('product', JSON.stringify(Product));    //string
+        // console.log(localStorage.getItem('product'));
+        // let product2 = JSON.parse(localStorage.getItem('product'));   //Object
+        // console.log(product2)
+
+        // localStorage.removeItem('Name'); //removes the value of the key  
+        // console.log(localStorage.getItem('product'))
+
+        localStorage.clear();
+        
+        
+
+    </script>
+</body>
+</html>
