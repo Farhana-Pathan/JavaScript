@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Pro | The Ultimate Duel</title>
+    <link rel="stylesheet" href="cricket.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="video-bg"></div> <!-- For a deep gradient background -->
+    
+    <main class="game-wrapper">
+        <header>
+            <h1 class="game-title">Cricket <span>Pro</span></h1>
+            <p class="subtitle">Choose your move to defeat the AI</p>
+        </header>
+
+        <section class="controls-section">
+            <div class="button-group">
+                <button class="game-btn" onclick="playGame('Bat')">
+                    <div class="icon-box"><img src="Bat.png" alt="Bat"></div>
+                    <span>Bat</span>
+                </button>
+
+                <button class="game-btn" onclick="playGame('Ball')">
+                    <div class="icon-box"><img src="Ball.png" alt="Ball"></div>
+                    <span>Ball</span>
+                </button>
+
+                <button class="game-btn" onclick="playGame('Stump')">
+                    <div class="icon-box"><img src="Stump.png" alt="Stump"></div>
+                    <span>Stump</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="display-board">
+            <div class="result-card">
+                <div class="move-visuals">
+                    <div class="move-slot">
+                        <small>You</small>
+                        <h3 id="user-move">-</h3>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="move-slot">
+                        <small>CPU</small>
+                        <h3 id="computer-move">-</h3>
+                    </div>
+                </div>
+                <h2 id="result">Ready?</h2>
+            </div>
+
+            <div class="score-card">
+                <p id="score">Wins: 0 | Losses: 0 | Ties: 0</p>
+            </div>
+
+            <button class="reset-btn" onclick="localStorage.clear(); resetScore();">
+                Reset Statistics
+            </button>
+        </section>
+    </main>
+
+    <script src="cricket.js"></script>
+</body>
+</html>
